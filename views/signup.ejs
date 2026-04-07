@@ -1,0 +1,62 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+    <link rel="stylesheet" href="/signup.css">
+</head>
+<body>
+    <header>
+        <h2><a href="/">Our wonderful App</a></h2>
+        <nav><a href="/login">Log in</a></nav>
+    </header>
+
+    <main>
+        <form action="/signup" method="post">
+            <h3>Create Account ✨</h3>
+            <p class="subtitle">Join us today, it's free!</p>
+
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username" placeholder="Choose a username">
+
+            <label for="fname">First Name:</label>
+            <input type="text" id="fname" name="fName" placeholder="Enter your first name">
+
+            <label for="lname">Last Name:</label>
+            <input type="text" id="lname" name="lName" placeholder="Enter your last name">
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email">
+
+            <label for="epass">Password:</label>
+            <input type="password" id="epass" name="Epass" placeholder="Enter your password">
+
+            <label for="cpass">Confirm Password:</label>
+            <input type="password" id="cpass" name="Cpass" placeholder="Confirm your password">
+
+            <label>Gender:</label>
+            <div class="gender-group">
+                <label><input type="radio" name="gender" value="male"> Male</label>
+                <label><input type="radio" name="gender" value="female"> Female</label>
+            </div>
+
+            <label class="checkbox-label">
+                <input type="checkbox" required>
+                I confirm that the information provided above is correct.
+            </label>
+
+            <% if (error) { %>
+            <p style="color: red; font-size: 0.9rem;"><%= error %></p>
+            <% } %>
+
+            <input type="submit" value="Sign Up">
+
+            <p class="switch">Already have an account? <a href="/login">Log in</a></p>
+        </form>
+    </main>
+
+    <footer>
+        <small>&copy; Our Wonderful App</small>
+    </footer>
+</body>
+</html>

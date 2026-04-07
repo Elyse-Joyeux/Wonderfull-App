@@ -1,0 +1,173 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* ✅ header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+}
+
+header h2 a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.3rem;
+    letter-spacing: 1px;
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 0.95rem;
+    border: 2px solid white;
+    padding: 6px 16px;
+    border-radius: 20px;
+    transition: all 0.3s;
+}
+
+header nav a:hover {
+    background-color: white;
+    color: #667eea;
+}
+
+/* ✅ main centers the form */
+main {
+    flex: 1;               /* takes up remaining space between header and footer */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+}
+
+form {
+    background-color: white;
+    border-radius: 20px;
+    padding: 2.5rem;
+    width: 420px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+h3 {
+    text-align: center;
+    font-size: 1.8rem;
+    color: #667eea;
+    letter-spacing: 1px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #aaa;
+    font-size: 0.88rem;
+    margin-bottom: 0.5rem;
+}
+
+label {
+    font-size: 0.82rem;
+    font-weight: bold;
+    color: #764ba2;
+    margin-top: 6px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+input[type="email"],
+input[type="password"],
+input[type="text"] {
+    width: 100%;
+    padding: 10px 14px;
+    border: 2px solid #e0d7f5;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    outline: none;
+    transition: all 0.3s;
+    background-color: #faf9ff;
+    color: #333;
+}
+
+input[type="email"]:focus,
+input[type="text"]:focus,
+input[type="password"]:focus {
+    border-color: #667eea;
+    background-color: white;
+    box-shadow: 0 0 0 4px rgba(102, 126, 234, 0.15);
+}
+
+/* forgot password link */
+.forgot {
+    text-align: right;
+    font-size: 0.82rem;
+    color: #667eea;
+    text-decoration: none;
+    margin-top: 2px;
+}
+
+.forgot:hover {
+    text-decoration: underline;
+}
+
+input[type="submit"] {
+    margin-top: 1rem;
+    padding: 12px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    letter-spacing: 1px;
+    transition: all 0.3s;
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+}
+
+input[type="submit"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(102, 126, 234, 0.5);
+}
+
+input[type="submit"]:active {
+    transform: translateY(0);
+}
+
+/* signup redirect link */
+.switch {
+    text-align: center;
+    font-size: 0.85rem;
+    color: #aaa;
+    margin-top: 0.5rem;
+}
+
+.switch a {
+    color: #667eea;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.switch a:hover {
+    text-decoration: underline;
+}
+
+/* ✅ footer */
+footer {
+    text-align: center;
+    padding: 1rem;
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 0.85rem;
+}
