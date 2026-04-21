@@ -1,2 +1,5 @@
 node_modules/
 .env
+cookies.txt
+index.html
+login.cgi
